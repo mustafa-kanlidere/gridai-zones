@@ -1,16 +1,16 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-07T08:27:12Z",
-  "valid_until": "2026-12-08T20:27:12Z",
-  "price_at_generation": 1.0848,
+  "generated_at": "2026-12-08T04:46:26Z",
+  "valid_until": "2026-12-09T16:46:26Z",
+  "price_at_generation": 1.0865,
   "range_low": 1.0177,
   "range_high": 1.2083,
   "buy_only_below": 1.06,
   "buy_weighted_to": 1.078,
   "sell_weighted_to": 1.105,
   "sell_only_above": 1.128,
-  "bias": "buy_weighted",
+  "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Spot near 2026 lows and the 1.09 cheap level, in the lower third of the 3y market range 1.0177-1.2083. The 3-month downtrend is intact and a Fed hike is likely on 9 Dec, so stay neutral here; buy-weighted only below 1.0780, sell-weighted above 1.1050."
+  "notes": "Spot 1.0865 after a 2.9 pct fall in 20 days. Fed hike priced for 9 Dec and ECB hike expected next week; US CPI Thursday. 20d up probability 0.45 is inside the neutral band, so bias neutral; levels unchanged."
 }

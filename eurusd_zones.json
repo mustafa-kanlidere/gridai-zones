@@ -1,9 +1,9 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-09T04:47:08Z",
-  "valid_until": "2026-12-10T16:47:08Z",
-  "price_at_generation": 1.0868,
+  "generated_at": "2026-12-10T04:49:58Z",
+  "valid_until": "2026-12-11T16:49:58Z",
+  "price_at_generation": 1.0881,
   "range_low": 1.0177,
   "range_high": 1.2083,
   "buy_only_below": 1.06,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.128,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Spot 1.0868 ahead of the Fed decision tonight (25bp hike priced, 2027 dots key). 20d fall 3.1 pct; US-EU 2y spread widened about 27bp in 20d. 20d up probability 0.46 is inside the neutral band, so bias neutral; levels unchanged."
+  "notes": "Spot 1.0881 after Fed hiked 25bp to 4.25 pct last night; dollar reaction muted. 20d move -2.7 pct. 20d up probability 0.46 is inside the neutral band, so bias neutral; levels unchanged."
 }

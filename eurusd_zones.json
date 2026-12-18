@@ -1,9 +1,9 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-17T04:49:32Z",
-  "valid_until": "2026-12-18T16:49:32Z",
-  "price_at_generation": 1.0683,
+  "generated_at": "2026-12-18T04:51:34Z",
+  "valid_until": "2026-12-19T16:51:34Z",
+  "price_at_generation": 1.0731,
   "range_low": 1.0184,
   "range_high": 1.2024,
   "buy_only_below": 1.05,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Spot 1.0683 new 20-month low after weak PMIs, 17 pips inside buy_weighted zone. 20d move -2.1 pct. ECB 25bp hike today fully priced; Fed Jan hike priced keeps USD support. 20d up probability 0.45 inside neutral band, so bias neutral and levels kept."
+  "notes": "Spot 1.0731 bounced ~48 pips after hawkish ECB 25bp hike to 2.75%, back into neutral band. 20d move -2.7 pct. US 2y 4.81 pct vs DE 2y 2.97 pct (184bp gap) keeps USD support. 20d up probability 0.45 inside neutral band, so bias neutral and levels kept."
 }

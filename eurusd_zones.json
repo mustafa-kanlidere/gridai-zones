@@ -1,8 +1,8 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-19T04:46:11Z",
-  "valid_until": "2026-12-20T16:46:11Z",
+  "generated_at": "2026-12-20T04:46:10Z",
+  "valid_until": "2026-12-21T16:46:10Z",
   "price_at_generation": 1.0668,
   "range_low": 1.0184,
   "range_high": 1.2024,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Weekend close 1.0668 (Yahoo 1.0671 / Myfxbook 1.0665), 8th weekly loss after hawkish Fed Williams remarks and cautious ECB. 20d move -2.7 pct. US 2y 4.81 pct vs DE 2y 3.03 pct (178bp gap) favours USD. 20d up probability 0.45 stays in neutral band, so bias neutral and levels unchanged."
+  "notes": "Sunday markets closed; Fri close 1.0668 (Yahoo 1.0669 / currency-api 1.0667), 8th weekly loss. 20d move -2.76 pct (-303 pips). US-DE 2y gap ~178bp and building EUR COT shorts (-80.3k net) favour USD. 20d up prob 0.45 in neutral band, so bias neutral and levels unchanged."
 }

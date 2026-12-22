@@ -1,9 +1,9 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-21T04:50:20Z",
-  "valid_until": "2026-12-22T16:50:20Z",
-  "price_at_generation": 1.0685,
+  "generated_at": "2026-12-22T04:51:26Z",
+  "valid_until": "2026-12-23T16:51:26Z",
+  "price_at_generation": 1.0687,
   "range_low": 1.0184,
   "range_high": 1.2024,
   "buy_only_below": 1.05,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Monday Asian rebound to 1.0685 (Yahoo 1.0687 / ER-API 1.0683) after 8th weekly loss. 20d move -2.59 pct (-284 pips). Fed Jan hike odds 83.8 pct and ~178bp US-DE 2y gap favour USD, balanced by hawkish ECB and stretched COT shorts. 20d up prob 0.45 stays in neutral band, so bias neutral and levels unchanged."
+  "notes": "Spot near 1.0687 (Yahoo 1.0688 / Coinbase 1.0686), 20d move -2.65 pct (-291 pips). US 2y rose to 4.852 pct vs EU 2y 2.97 pct (~188bp gap) with 83 pct Jan Fed hike priced ahead of US PCE; fresh model 0.448/0.437. 20d prob 0.44 stays in neutral band, so bias neutral and levels unchanged."
 }

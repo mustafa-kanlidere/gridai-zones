@@ -1,9 +1,9 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-23T04:50:52Z",
-  "valid_until": "2026-12-24T16:50:52Z",
-  "price_at_generation": 1.0682,
+  "generated_at": "2026-12-24T04:50:58Z",
+  "valid_until": "2026-12-25T16:50:58Z",
+  "price_at_generation": 1.0687,
   "range_low": 1.0184,
   "range_high": 1.2024,
   "buy_only_below": 1.05,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Spot near 1.0682 (Yahoo 1.0684 / Coinbase 1.0681), 20d move -1.85 pct (-201 pips). US 2y 4.86 pct vs EU 2y 2.98 pct (188bp gap) and ~85 pct Jan Fed hike priced ahead of US Core PCE/GDP; model 0.448/0.437. 20d prob 0.44 stays in neutral band, so bias neutral and levels unchanged."
+  "notes": "Spot near 1.0687 (Yahoo 1.0690 / Coinbase 1.0685), 20d move -2.37 pct (-259 pips). US PCE 3.8 pct / core 3.4 pct YoY keeps Fed Jan hike priced; US-EU 2y spread ~185bp (4.85 vs 3.00 pct); fresh model 0.448/0.435. 20d prob 0.44 stays in neutral band, so bias neutral and levels unchanged."
 }

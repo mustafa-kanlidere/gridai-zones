@@ -1,9 +1,9 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-25T04:49:41Z",
-  "valid_until": "2026-12-26T16:49:41Z",
-  "price_at_generation": 1.0705,
+  "generated_at": "2026-12-26T04:45:15Z",
+  "valid_until": "2026-12-27T16:45:15Z",
+  "price_at_generation": 1.0704,
   "range_low": 1.0184,
   "range_high": 1.2024,
   "buy_only_below": 1.05,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Spot near 1.0705 (Yahoo 1.0705 / Coinbase 1.0705) in thin Christmas trade, 20d move -2.43 pct (-267 pips). US-EU 2y spread ~182bp (4.85 vs 3.03 pct), ~85 pct Jan Fed hike priced, ECB Stournaras hints pause; fresh model 0.469/0.461. 20d prob 0.45 stays in neutral band, so bias neutral and levels unchanged."
+  "notes": "Weekend close near 1.0704 (Yahoo 1.0704 / ER-API 1.0700), 20d close move -2.69 pct (-295 pips). US-EU 2y spread ~182bp (4.85 vs 3.03 pct), ~85 pct Jan Fed hike priced, ECB pause hints; fresh model 0.467/0.457. 20d prob 0.45 stays in neutral band, so bias neutral and levels unchanged."
 }

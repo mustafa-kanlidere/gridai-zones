@@ -1,8 +1,8 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-26T04:45:15Z",
-  "valid_until": "2026-12-27T16:45:15Z",
+  "generated_at": "2026-12-27T04:46:16Z",
+  "valid_until": "2026-12-28T16:46:16Z",
   "price_at_generation": 1.0704,
   "range_low": 1.0184,
   "range_high": 1.2024,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Weekend close near 1.0704 (Yahoo 1.0704 / ER-API 1.0700), 20d close move -2.69 pct (-295 pips). US-EU 2y spread ~182bp (4.85 vs 3.03 pct), ~85 pct Jan Fed hike priced, ECB pause hints; fresh model 0.467/0.457. 20d prob 0.45 stays in neutral band, so bias neutral and levels unchanged."
+  "notes": "Sunday, markets closed near 1.0704 (Yahoo 1.0704 / ER-API 1.0702), 20d close move -2.69 pct (-295 pips). Tweezer bottom near 1.0659 in falling channel; thin year-end week with Fed minutes Wed 30 Dec. US-EU 2y spread ~182bp; fresh model 0.467/0.457. 20d prob 0.45 stays in neutral band, so bias neutral and levels unchanged."
 }

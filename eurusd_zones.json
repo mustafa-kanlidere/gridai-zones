@@ -1,9 +1,9 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-29T04:45:30Z",
-  "valid_until": "2026-12-30T16:45:30Z",
-  "price_at_generation": 1.067,
+  "generated_at": "2026-12-30T04:47:20Z",
+  "valid_until": "2026-12-31T16:47:20Z",
+  "price_at_generation": 1.0627,
   "range_low": 1.0184,
   "range_high": 1.2024,
   "buy_only_below": 1.05,
@@ -12,5 +12,5 @@
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Year-end Tuesday, spot 1.0670 (Yahoo 1.0670 / ER-API 1.0679), 20d close move -2.49 pct (-274 pips). Fed minutes Wed 30 Dec; US-EU 2y gap ~182bp favours USD; fresh model 0.475/0.469. 20d prob 0.45 in neutral band, so bias neutral and levels unchanged."
+  "notes": "Spot 1.0627 new 22-month low (Yahoo 1.0627 / ER-API 1.0651 stale), 20d close move -2.36 pct (-257 pips). Fed minutes today, Jan hike 84 pct priced; model 0.475/0.471. 20d prob 0.44 in neutral band, so bias neutral and levels unchanged."
 }

@@ -1,16 +1,16 @@
 {
   "version": 1,
   "symbol": "EURUSD",
-  "generated_at": "2026-12-31T04:48:47Z",
-  "valid_until": "2027-01-01T16:48:47Z",
-  "price_at_generation": 1.0597,
+  "generated_at": "2027-01-01T04:42:58Z",
+  "valid_until": "2027-01-02T16:42:58Z",
+  "price_at_generation": 1.0552,
   "range_low": 1.0184,
   "range_high": 1.2024,
-  "buy_only_below": 1.05,
+  "buy_only_below": 1.04,
   "buy_weighted_to": 1.07,
   "sell_weighted_to": 1.1,
   "sell_only_above": 1.125,
   "bias": "neutral",
   "confidence": 0.5,
-  "notes": "Spot 1.0597 new 22-month low (Yahoo 1.0597 / ER-API 1.0603), 20d close move -2.33 pct (-254 pips). Fed Jan hike bets and US-EU 2y gap favour USD; model 0.48/0.473. 20d prob 0.45 in neutral band, so bias neutral and levels unchanged."
+  "notes": "Spot 1.0552 new 22-month low (Yahoo 1.0552 / ER-API 1.0572), 20d close move -2.41 pct (-261 pips). Fed Jan hike bets and ~180bp US-EU 2y gap favour USD; model 0.476/0.471. 20d prob 0.45 in neutral band so bias neutral; buy_only_below lowered 1.05 to 1.04 to avoid buy-only mode in the downtrend."
 }
